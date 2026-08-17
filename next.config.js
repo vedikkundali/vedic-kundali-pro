@@ -1,6 +1,9 @@
 /** @type {import('next').NextConfig} */
+
 const nextConfig = {
-  serverExternalPackages: ['@swisseph/node'],
+  experimental: {
+    serverComponentsExternalPackages: ['@swisseph/node'],
+  },
 };
 
 export default nextConfig;
