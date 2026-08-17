@@ -12,3 +12,7 @@
 - Added responsive accessibility focus states and reduced-motion support.
 - Added Vercel deployment configuration.
 - Expanded production documentation, privacy/licensing notes and launch checklist.
+
+## 3.1.1 — Vercel Node runtime fix
+- Pin Vercel/Node runtime to Node.js 20.x for the native Swiss Ephemeris binding.
+- Add ESM package metadata and .nvmrc for consistent deployment behavior.
