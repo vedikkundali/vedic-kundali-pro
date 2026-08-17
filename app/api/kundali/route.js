@@ -1,3 +1,4 @@
+export const runtime = 'nodejs';
 import {NextResponse} from 'next/server';
 import {calculateChart} from '../../../lib/astrology/calculator';
 import {interpretChart} from '../../../lib/ai/interpret';
