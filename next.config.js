@@ -3,4 +3,4 @@ const nextConfig = {
   serverExternalPackages: ['@swisseph/node'],
 };
 
-module.exports = nextConfig;
+export default nextConfig;
